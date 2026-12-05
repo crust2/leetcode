@@ -31,6 +31,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/crust2/leetcode/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/crust2/leetcode/tree/master/0412-fizz-buzz) |
 | [0509-fibonacci-number](https://github.com/crust2/leetcode/tree/master/0509-fibonacci-number) |
+| [0633-sum-of-square-numbers](https://github.com/crust2/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [1390-four-divisors](https://github.com/crust2/leetcode/tree/master/1390-four-divisors) |
 | [1523-count-odd-numbers-in-an-interval-range](https://github.com/crust2/leetcode/tree/master/1523-count-odd-numbers-in-an-interval-range) |
 | [3871-count-commas-in-range-ii](https://github.com/crust2/leetcode/tree/master/3871-count-commas-in-range-ii) |
@@ -45,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0162-find-peak-element](https://github.com/crust2/leetcode/tree/master/0162-find-peak-element) |
 | [0268-missing-number](https://github.com/crust2/leetcode/tree/master/0268-missing-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/crust2/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
+| [0633-sum-of-square-numbers](https://github.com/crust2/leetcode/tree/master/0633-sum-of-square-numbers) |
 | [0704-binary-search](https://github.com/crust2/leetcode/tree/master/0704-binary-search) |
 ## Bit Manipulation
 |  |
@@ -84,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/crust2/leetcode/tree/master/0125-valid-palindrome) |
+| [0633-sum-of-square-numbers](https://github.com/crust2/leetcode/tree/master/0633-sum-of-square-numbers) |
 ## String
 |  |
 | ------- |
