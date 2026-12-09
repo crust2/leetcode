@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/crust2/leetcode/tree/master/0414-third-maximum-number) |
 | [0540-single-element-in-a-sorted-array](https://github.com/crust2/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/crust2/leetcode/tree/master/0704-binary-search) |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
 | [1390-four-divisors](https://github.com/crust2/leetcode/tree/master/1390-four-divisors) |
 | [1480-running-sum-of-1d-array](https://github.com/crust2/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1929-concatenation-of-array](https://github.com/crust2/leetcode/tree/master/1929-concatenation-of-array) |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/crust2/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/crust2/leetcode/tree/master/0268-missing-number) |
 | [0414-third-maximum-number](https://github.com/crust2/leetcode/tree/master/0414-third-maximum-number) |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
 ## Enumeration
 |  |
 | ------- |
@@ -124,4 +126,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/crust2/leetcode/tree/master/1480-running-sum-of-1d-array) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Merge Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Bucket Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Radix Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Counting Sort
+|  |
+| ------- |
+| [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
 <!---LeetCode Topics End-->
