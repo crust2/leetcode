@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0033-search-in-rotated-sorted-array](https://github.com/crust2/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/crust2/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
 | [0035-search-insert-position](https://github.com/crust2/leetcode/tree/master/0035-search-insert-position) |
+| [0075-sort-colors](https://github.com/crust2/leetcode/tree/master/0075-sort-colors) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/crust2/leetcode/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/crust2/leetcode/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0162-find-peak-element](https://github.com/crust2/leetcode/tree/master/0162-find-peak-element) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/crust2/leetcode/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/crust2/leetcode/tree/master/0217-contains-duplicate) |
 | [0242-valid-anagram](https://github.com/crust2/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/crust2/leetcode/tree/master/0268-missing-number) |
@@ -97,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0027-remove-element](https://github.com/crust2/leetcode/tree/master/0027-remove-element) |
+| [0075-sort-colors](https://github.com/crust2/leetcode/tree/master/0075-sort-colors) |
 | [0125-valid-palindrome](https://github.com/crust2/leetcode/tree/master/0125-valid-palindrome) |
 | [0633-sum-of-square-numbers](https://github.com/crust2/leetcode/tree/master/0633-sum-of-square-numbers) |
 ## String
@@ -150,4 +153,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/crust2/leetcode/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/crust2/leetcode/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
