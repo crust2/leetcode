@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0540-single-element-in-a-sorted-array](https://github.com/crust2/leetcode/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/crust2/leetcode/tree/master/0704-binary-search) |
 | [0705-design-hashset](https://github.com/crust2/leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/crust2/leetcode/tree/master/0706-design-hashmap) |
 | [0912-sort-an-array](https://github.com/crust2/leetcode/tree/master/0912-sort-an-array) |
 | [1390-four-divisors](https://github.com/crust2/leetcode/tree/master/1390-four-divisors) |
 | [1480-running-sum-of-1d-array](https://github.com/crust2/leetcode/tree/master/1480-running-sum-of-1d-array) |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0242-valid-anagram](https://github.com/crust2/leetcode/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/crust2/leetcode/tree/master/0268-missing-number) |
 | [0705-design-hashset](https://github.com/crust2/leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/crust2/leetcode/tree/master/0706-design-hashmap) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/crust2/leetcode/tree/master/3718-smallest-missing-multiple-of-k) |
 ## Math
 |  |
@@ -181,12 +183,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/crust2/leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/crust2/leetcode/tree/master/0706-design-hashmap) |
 ## Design
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/crust2/leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/crust2/leetcode/tree/master/0706-design-hashmap) |
 ## Hash Function
 |  |
 | ------- |
 | [0705-design-hashset](https://github.com/crust2/leetcode/tree/master/0705-design-hashset) |
+| [0706-design-hashmap](https://github.com/crust2/leetcode/tree/master/0706-design-hashmap) |
 <!---LeetCode Topics End-->
