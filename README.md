@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/crust2/leetcode/tree/master/0014-longest-common-prefix) |
 | [0027-remove-element](https://github.com/crust2/leetcode/tree/master/0027-remove-element) |
 | [0033-search-in-rotated-sorted-array](https://github.com/crust2/leetcode/tree/master/0033-search-in-rotated-sorted-array) |
 | [0034-find-first-and-last-position-of-element-in-sorted-array](https://github.com/crust2/leetcode/tree/master/0034-find-first-and-last-position-of-element-in-sorted-array) |
@@ -108,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/crust2/leetcode/tree/master/0014-longest-common-prefix) |
 | [0125-valid-palindrome](https://github.com/crust2/leetcode/tree/master/0125-valid-palindrome) |
 | [0242-valid-anagram](https://github.com/crust2/leetcode/tree/master/0242-valid-anagram) |
 | [0412-fizz-buzz](https://github.com/crust2/leetcode/tree/master/0412-fizz-buzz) |
@@ -169,4 +171,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/crust2/leetcode/tree/master/0229-majority-element-ii) |
+## Trie
+|  |
+| ------- |
+| [0014-longest-common-prefix](https://github.com/crust2/leetcode/tree/master/0014-longest-common-prefix) |
 <!---LeetCode Topics End-->
